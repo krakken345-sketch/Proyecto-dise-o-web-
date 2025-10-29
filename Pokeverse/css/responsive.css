@@ -1,0 +1,8 @@
+/* responsive.css */
+@media (max-width: 768px){
+  .hero-section{height:60vh}
+  .hero-text h1{font-size:1.6rem}
+}
+@media (min-width: 769px) and (max-width: 1199px){
+  .hero-section{height:70vh}
+}
